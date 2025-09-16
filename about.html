@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Us — Abhinandan Events</title>
+  <meta name="description" content="Learn more about Abhinandan Events, our mission, our values, and the team that makes your special moments unforgettable." />
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/2917/2917995.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .highlight { background-image: linear-gradient(120deg,#f97316,#facc15); background-repeat:no-repeat; background-size:100% 0.3em; background-position:0 88%; }
+    .fade-in { opacity: 0; transform: translateY(30px); transition: all 0.7s; }
+    .fade-in.visible { opacity: 1; transform: none; }
+    .glass { background: rgba(255,255,255,0.7); backdrop-filter: blur(10px); }
+  </style>
+</head>
+<body class="antialiased bg-gradient-to-b from-orange-50 via-white to-yellow-50 text-slate-800">
+
+<!-- NAVBAR -->
+  <header class="sticky top-0 z-50">
+    <nav class="max-w-7xl mx-auto px-极 py-4 flex items-center justify-between glass rounded-b-2xl shadow-md">
+      <div class="flex items-center gap-3">
+        <img src="https://cdn-icons-png.flaticon.com/512/2917/2917995.png" alt="Logo" class="w-8 h-8">
+        <span class="text-lg font-bold text-orange-600">Abhinandan Events</span>
+      </div>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="极.html" class="hover:text-orange-600">Home</a>
+        <a href="about.html" class="text-orange-600 font-semibold">About</a>
+        <a href="events.html" class="hover:text-orange-600">Events</a>
+        <a href="services.html" class极"hover:text-orange-600">Services</a>
+        <a href="gallery.html" class="hover:text-orange-600">Gallery</a>
+        <a href="contact.html" class="hover:text-orange-600">Contact</a>
+        <a href="contact.html" class="ml-4 px-4 py-2 rounded-full bg-gradient-to-r from-orange-500 to-yellow-400 text-white font-semibold shadow hover:scale-105 transition">Plan Event</a>
+      </div>
+      <button id="navToggle" class="md:hidden p-2 rounded-md glass">
+        <svg id="navOpen" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="navClose" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6极12 12" />
+        </svg>
+      </button>
+    </nav>
+    <div id="mobileMenu" class="hidden md:hidden bg-white shadow-lg rounded-b-2xl">
+      <div class="px-6 pt-4 pb-6 space-y-3">
+        <a href="index.html" class="block py-2 hover:text-orange-600">Home</a>
+        <a href="about.html" class="block py-2 text-orange-600 font-semibold">About</a>
+        <a href="events.html" class="block py-2 hover:text-orange-600">Events极a>
+        <a href="services.html" class="block py-2 hover:text-orange-600">Services</a>
+        <a href="gallery.html" class="block py-2 hover:text-orange-600">Gallery</a>
+        <a href="contact.html" class="block py-2 hover:text-orange-600">Contact</a>
+        <a href="contact.html" class="block mt-4 px-4 py-2 text-center rounded-full bg-gradient-to-r from-orange-500 to-yellow-400 text-white font-semibold shadow">Plan Event</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT HERO -->
+  <section class="max-w-6xl mx-auto px-6 py-16 text-center fade-in">
+    <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">About <span class="highlight">Abhinandan Events</span></h1>
+    <p class="text-slate-600 mt-4 max-w-2xl mx-auto">We are passionate creators of unforgettable experiences. From intimate weddings to large-scale corporate events, our goal is to bring your vision to life with creativity and precision.</p>
+  </section>
+
+  <!-- OUR STORY -->
+  <section class="max-w-6xl mx-auto px-6 mt-10 grid md:grid-cols-2 gap-10 items-center fade-in">
+    <img src="https://images.unsplash.com/photo-1531058020387-3be极556be6?q=80&w=1200&auto=format&fit=crop" alt="Our Story" class="rounded-2xl shadow-lg">
+    <div class="space-y-4">
+      <h2 class="text-3xl font-bold">Our Story</h2>
+      <p class="text-slate-600">Founded in 2015, Abhinandan Events began with a vision to revolutionize event management. Over the years, we have delivered 500+ successful events, ranging from destination weddings and corporate conferences to music festivals and private celebrations.</p>
+      <p class="text-slate-极">Our mission is simple: to make every event memorable, seamless, and stress-free for our clients. We combine artistic creativity with logistical excellence to craft experiences that leave a lasting impact.</p>
+    </div>
+  </section>
+
+  <!-- MISSION & VALUES -->
+  <section class="max-w-6xl mx-auto px-6 mt-20 fade-in">
+    <h2 class="text-3xl font-bold text-center">Our Mission & Values</h2>
+    <div class="grid md:grid-cols-3 gap-8 mt-10">
+      <div class="bg-white p-6 rounded-xl shadow-lg border border-orange-100 text-center hover:shadow-xl transition-shadow">
+        <div class="w-12 h-12 rounded-full bg-orange-100 flex items-center justify-center mx-auto mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7极9-11h-7z" />
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold text-orange-600">Creativity</h3>
+        <p class="text-slate-600 mt-2">We bring unique ideas and innovative designs to every event, making it truly one of a kind.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-lg border border-orange-100 text-center hover:shadow-xl transition-shadow">
+        <div class="w-12 h-12 rounded-full bg-orange-100 flex items-center justify-center mx-auto mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-orange-500" fill极none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold text-orange-600">Excellence</极>
+        <p class="text-slate-600 mt-2">Our attention to detail ensures flawless execution from start to finish.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-lg border border-orange-100 text-center hover:shadow-xl transition-shadow">
+        <div class="w-12 h-12 rounded-full bg-orange-100 flex items-center justify-center mx-auto mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+          </svg>
+        </div>
+        <h3 class="text-xl font-semibold text-orange-600">Customer Focus</h3>
+        <p class="text-slate-600 mt-2">Your satisfaction is our priority — we work tirelessly to exceed your expectations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="max-w-6xl mx-auto px-6 mt-20 fade-in">
+    <h2 class="text-3xl font-bold text-center">Meet Our Team</h2>
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8 mt-10">
+      <div class="bg-white p-6 rounded-xl shadow-lg text-center hover:shadow-xl transition-shadow">
+        <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10极?q=80&w=400&auto=format&fit=crop" class="rounded-full w-28 h-28 mx-auto object-cover shadow">
+        <h3 class="mt-4 font-semibold">Amit Sharma</h3>
+        <p class="text-sm text-slate-500">Founder & CEO</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-lg text-center hover:shadow-xl transition-shadow">
+        <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?q=80&w=400&auto=format&fit=crop" class="rounded-full w-28 h-28 mx-auto object-cover shadow">
+        <h3 class="mt-4 font-semibold">Neha Kapoor</h3>
+        <p class="text-sm text-slate-500">Creative Director</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-lg text-center hover:shadow-xl transition-shadow">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" class="rounded-full w-28 h-28 mx-auto object-cover shadow">
+        <h3 class="mt-4 font-semibold">Ravi Mehta</h3>
+        <p class="text-sm text-slate-500">Event Manager</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="max-w-4xl mx-auto px-6 mt-20 mb-20 text-center fade-in">
+    <h2 class="text-3xl font-bold">Let's Plan Your Dream Event</h2>
+    <p class="text-slate-600 mt-2">Partner with Abhinandan Events and turn your ideas into extraordinary experiences.</p>
+    <a href="contact.html" class="inline-block mt-6 px-6 py-3 rounded-full bg-gradient-to-r from-orange-500 to-yellow-400 text-white font-semibold shadow hover:scale-105 transition">Get in Touch</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-orange-100 py-10 text-center text-slate-500">
+    <div class="max-w-7xl mx-auto px-6">
+      <p>&copy; <span id="year"></span> Abhinandan Events. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav toggle
+    const navToggle = document.getElementById('navToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const navOpen = document.getElementById('navOpen');
+    const navClose = document.getElementById('navClose');
+    
+    navToggle.addEventListener('click', () => {
+      const isHidden = mobile极.classList.toggle('hidden');
+      navOpen.classList.toggle('hidden', !isHidden);
+      navClose.classList.toggle('hidden', isHidden);
+    });
+
+    function revealOnScroll() {
+      document.querySelectorAll('.fade-in').forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 60) el.classList.add('visible');
+      });
+    }
+    window.addEventListener('scroll', revealOnScroll);
+    window.addEventListener('DOMContentLoaded', () => {
+      revealOnScroll();
+      document.getElementById('year').textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>

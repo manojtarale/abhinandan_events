@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Our Services — Abhinandan Events</title>
+  <meta name="description" content="Explore our event management services: weddings, corporate events, parties, decor, catering, and more." />
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/2917/2917995.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .highlight { background-image: linear-gradient(120deg,#f97316,#facc15); background-repeat:no-repeat; background-size:100% 0.28em; background-position:0 88%; }
+    .fade-in { opacity: 0; transform: translateY(22px); transition: all 0.65s cubic-bezier(.2,.9,.2,1); }
+    .fade-in.visible { opacity: 1; transform: none; }
+    .glass { background: rgba(255,255,255,0.72); backdrop-filter: blur(8px); }
+    /* small visual tweak so images don't jump layout while loading */
+    img[sizes] { display:block; }
+  </style>
+</head>
+<body class="antialiased bg-gradient-to-b from-orange-50 via-white to-yellow-50 text-slate-800">
+
+  <!-- HEADER / NAV (shared style across pages) -->
+  <header class="sticky top-0 z-50">
+    <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between glass rounded-b-2xl shadow-md" aria-label="Main navigation">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="https://cdn-icons-png.flaticon.com/512/2917/2917995.png" alt="Abhinandan Events logo" class="w-8 h-8">
+        <span class="text-lg font-bold text-orange-600">Abhinandan Events</span>
+      </a>
+
+      <!-- desktop links -->
+      <div class="hidden md:flex items-center gap-6" role="navigation" aria-label="Primary">
+        <a href="index.html" class="hover:text-orange-600 focus:outline-none focus:ring focus:ring-orange-200 rounded">Home</a>
+        <a href="about.html" class="hover:text-orange-600 focus:outline-none focus:ring focus:ring-orange-200 rounded">About</a>
+        <a href="events.html" class="hover:text-orange-600 focus:outline-none focus:ring focus:ring-orange-200 rounded">Events</a>
+        <a href="services.html" class="text-orange-600 font-semibold" aria-current="page">Services</a>
+        <a href="gallery.html" class="hover:text-orange-600 focus:outline-none focus:ring focus:ring-orange-200 rounded">Gallery</a>
+        <a href="contact.html" class="hover:text-orange-600 focus:outline-none focus:ring focus:ring-orange-200 rounded">Contact</a>
+        <a href="contact.html" class="ml-4 px-4 py-2 rounded-full bg-gradient-to-r from-orange-500 to-yellow-400 text-white font-semibold shadow hover:scale-105 transition transform-gpu focus:outline-none focus:ring-2 focus:ring-orange-300">Plan Event</a>
+      </div>
+
+      <!-- mobile toggle -->
+      <button id="navToggle" aria-controls="mobileMenu" aria-expanded="false" class="md:hidden p-2 rounded-md glass focus:outline-none focus:ring-2 focus:ring-orange-300">
+        <svg id="navOpen" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="navClose" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </nav>
+
+    <!-- mobile menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white shadow-lg rounded-b-2xl" role="menu" aria-label="Mobile menu">
+      <div class="px-6 pt-4 pb-6 space-y-3">
+        <a href="index.html" class="block py-2 hover:text-orange-600">Home</a>
+        <a href="about.html" class="block py-2 hover:text-orange-600">About</a>
+        <a href="events.html" class="block py-2 hover:text-orange-600">Events</a>
+        <a href="services.html" class="block py-2 text-orange-600 font-semibold">Services</a>
+        <a href="gallery.html" class="block py-2 hover:text-orange-600">Gallery</a>
+        <a href="contact.html" class="block py-2 hover:text-orange-600">Contact</a>
+        <a href="contact.html" class="block mt-4 px-4 py-2 text-center rounded-full bg-gradient-to-r from-orange-500 to-yellow-400 text-white font-semibold shadow">Plan Event</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="max-w-5xl mx-auto px-6 py-16 text-center fade-in" aria-labelledby="services-hero-title">
+      <h1 id="services-hero-title" class="text-4xl md:text-5xl font-extrabold leading-tight">Our <span class="highlight">Services</span></h1>
+      <p class="mt-4 text-slate-600 max-w-2xl mx-auto">From concept to celebration, we offer a complete range of event management solutions to make your moments unforgettable.</p>
+    </section>
+
+    <!-- SERVICE CARDS -->
+    <section class="max-w-6xl mx-auto px-6 grid gap-8 md:grid-cols-3 fade-in" aria-label="Primary services">
+      <article class="bg-white p-6 rounded-xl shadow-lg border border-orange-100 hover:shadow-xl transition-shadow" >
+        <img src="https://images.unsplash.com/photo-1529634895341-74a0b1b443d7?q=80&w=1200&auto=format&fit=crop" alt="Wedding planning set up" class="rounded-lg h-48 w-full object-cover mb-4" loading="lazy" sizes="(max-width: 768px) 100vw, 33vw">
+        <h3 class="text-xl font-bold mb-2">Wedding Planning</h3>
+        <p class="text-slate-600 text-sm">From intimate ceremonies to grand celebrations, we handle decor, catering, music, and logistics.</p>
+      </article>
+
+      <article class="bg-white p-6 rounded-xl shadow-lg border border-orange-100 hover:shadow-xl transition-shadow" >
+        <img src="https://images.unsplash.com/photo-1581092334651-ddf46aa9d5d1?q=80&w=1200&auto=format&fit=crop" alt="Corporate event stage" class="rounded-lg h-48 w-full object-cover mb-4" loading="lazy" sizes="(max-width: 768px) 100vw, 33vw">
+        <h3 class="text-xl font-bold mb-2">Corporate Events</h3>
+        <p class="text-slate-600 text-sm">Professional conferences, product launches, and team-building activities executed with precision.</p>
+      </article>
+
+      <article class="bg-white p-6 rounded-xl shadow-lg border border-orange-100 hover:shadow-xl transition-shadow" >
+        <img src="https://images.unsplash.com/photo-1604937455094-ef3f6f12e08a?q=80&w=1200&auto=format&fit=crop" alt="Birthday party celebration" class="rounded-lg h-48 w-full object-cover mb-4" loading="lazy" sizes="(max-width: 768px) 100vw, 33vw">
+        <h3 class="text-xl font-bold mb-2">Birthday & Private Parties</h3>
+        <p class="text-slate-600 text-sm">Creative themes, entertainment, and personalized arrangements for your special occasions.</p>
+      </article>
+    </section>
+
+    <!-- EXTRA SERVICES -->
+    <section class="max-w-6xl mx-auto px-6 mt-16 grid gap-8 md:grid-cols-3 fade-in" aria-label="Additional services">
+      <div class="bg-white p-6 rounded-xl shadow-lg border border-orange-100 hover:shadow-xl transition-shadow">
+        <div class="w-12 h-12 rounded-full bg-orange-100 flex items-center justify-center mb-4" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
+          </svg>
+        </div>
+        <h4 class="text-lg font-bold mb-2">Decor & Styling</h4>
+        <p class="text-slate-600 text-sm">Elegant decor, floral arrangements, and stage setups to match your vision.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow-lg border border-orange-100 hover:shadow-xl transition-shadow">
+        <div class="w-12 h-12 rounded-full bg-orange-100 flex items-center justify-center mb-4" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" />
+          </svg>
+        </div>
+        <h4 class="text-lg font-bold mb-2">Catering Services</h4>
+        <p class="text-slate-600 text-sm">Custom menus, multi-cuisine options, and top-class food presentation.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow-lg border border-orange-100 hover:shadow-xl transition-shadow">
+        <div class="w-12 h-12 rounded-full bg-orange-100 flex items-center justify-center mb-4" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+        </div>
+        <h4 class="text-lg font-bold mb-2">Entertainment</h4>
+        <p class="text-slate-600 text-sm">Live bands, DJs, performers, and anchors to make your event lively.</p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="max-w-4xl mx-auto px-6 mt-20 text-center fade-in">
+      <h2 class="text-3xl font-bold">Let's Plan Your Event</h2>
+      <p class="mt-4 text-slate-600">Tell us about your dream event, and we'll bring it to life.</p>
+      <a href="contact.html" class="inline-block mt-6 px-6 py-3 rounded-full bg-gradient-to-r from-orange-500 to-yellow-400 text-white font-semibold shadow hover:scale-105 transition transform-gpu focus:outline-none focus:ring-2 focus:ring-orange-300">Get Started</a>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="mt-20 border-t border-orange-100 py-10 text-center text-slate-500">
+    <div class="max-w-7xl mx-auto px-6">
+      <p>© <span id="year"></span> Abhinandan Events. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Shared UI script: mobile menu, reveal on scroll, footer year, accessibility helpers
+    (function () {
+      const navToggle = document.getElementById('navToggle');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const navOpen = document.getElementById('navOpen');
+      const navClose = document.getElementById('navClose');
+
+      function setNavExpanded(expanded) {
+        navToggle.setAttribute('aria-expanded', String(expanded));
+        if (expanded) {
+          mobileMenu.classList.remove('hidden');
+          navOpen.classList.add('hidden');
+          navClose.classList.remove('hidden');
+        } else {
+          mobileMenu.classList.add('hidden');
+          navOpen.classList.remove('hidden');
+          navClose.classList.add('hidden');
+        }
+      }
+
+      navToggle.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        setNavExpanded(isHidden);
+      });
+
+      // close on outside click
+      document.addEventListener('click', (e) => {
+        if (!mobileMenu.contains(e.target) && !navToggle.contains(e.target)) {
+          setNavExpanded(false);
+        }
+      });
+
+      // close on ESC
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') setNavExpanded(false);
+      });
+
+      // footer year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // reveal on scroll
+      function revealOnScroll() {
+        document.querySelectorAll('.fade-in').forEach(el => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < window.innerHeight - 60) el.classList.add('visible');
+        });
+      }
+      window.addEventListener('scroll', revealOnScroll);
+      window.addEventListener('DOMContentLoaded', revealOnScroll);
+    })();
+  </script>
+</body>
+</html>

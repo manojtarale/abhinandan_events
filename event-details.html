@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Event Details — Abhinandan Events</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .fade-in { opacity: 0; transform: translateY(30px); transition: all 0.7s; }
+    .fade-in.visible { opacity: 1; transform: none; }
+  </style>
+</head>
+<body class="antialiased bg-gradient-to-b from-orange-50 via-white to-yellow-50 text-slate-800">
+
+<!-- HEADER -->
+<header class="sticky top-0 z-50 bg-white shadow-md py-4 px-6 flex justify-between items-center">
+  <a href="events.html" class="text-orange-600 font-bold hover:underline">← Back to Events</a>
+</header>
+
+<!-- EVENT HERO -->
+<section class="max-w-5xl mx-auto px-6 py-10 fade-in">
+  <h1 id="eventTitle" class="text-2xl md:text-4xl font-extrabold mb-4"></h1>
+  <p id="eventTagline" class="text-orange-600 font-semibold mb-4"></p>
+  <img id="eventImage" src="" alt="" class="w-full h-96 object-cover rounded-xl shadow-lg mb-6">
+</section>
+
+<!-- EVENT DETAILS -->
+<section class="max-w-5xl mx-auto px-6 py-6 fade-in">
+  <h2 class="text-2xl font-bold mb-4">Event Details</h2>
+  <div class="grid md:grid-cols-3 gap-6 text-slate-700">
+    <div><span class="font-semibold">Date:</span> <span id="eventDate"></span></div>
+    <div><span class="font-semibold">Time:</span> <span id="eventTime"></span></div>
+    <div><span class="font-semibold">Location:</span> <span id="eventLocation"></span></div>
+  </div>
+  <p id="eventDescription" class="text-slate-600 mt-4 text-lg"></p>
+</section>
+
+<!-- EVENT GALLERY -->
+<section class="max-w-5xl mx-auto px-6 py-6 fade-in">
+  <h2 class="text-2xl font-bold mb-4">Gallery</h2>
+  <div id="gallery" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+</section>
+
+<!-- EVENT SCHEDULE -->
+<section class="max-w-5xl mx-auto px-6 py-6 fade-in">
+  <h2 class="text-2xl font-bold mb-4">Schedule</h2>
+  <ul id="eventSchedule" class="list-disc pl-6 space-y-2 text-slate-700"></ul>
+</section>
+
+<!-- CTA -->
+<section class="max-w-5xl mx-auto px-6 py-10 text-center fade-in">
+  <h2 class="text-3xl font-bold">Plan Your Event With Us</h2>
+  <p class="text-slate-600 mt-2">Let our team make your dream event come true.</p>
+  <a href="contact.html" class="inline-block mt-6 px-6 py-3 rounded-full bg-gradient-to-r from-orange-500 to-yellow-400 text-white font-semibold shadow hover:scale-105 transition">Start Planning</a>
+</section>
+
+<script>
+  // Sample event data
+  const events = {
+    "riya-amit-wedding": {
+      title: "Riya & Amit's Wedding",
+      tagline: "A Romantic Beach Wedding",
+      image: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=600",
+      date: "25 Dec 2023",
+      time: "5:00 PM - 11:00 PM",
+      location: "Goa Beach Resort, India",
+      description: "A beautiful beach wedding with sunset ceremony, live music, and elegant reception for friends and family.",
+      gallery: [
+        "https://images.unsplash.com/photo-1526676035503-203eecda1b99?q=80&w=600",
+        "https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2?q=80&w=600",
+        "https://images.unsplash.com/photo-1504198453319-5ce911bafcde?q=80&w=600"
+      ],
+      schedule: [
+        "5:00 PM - Welcome Drinks & Music",
+        "5:30 PM - Wedding Ceremony",
+        "6:30 PM - Couple Photography Session",
+        "7:00 PM - Dinner & Reception",
+        "9:00 PM - Dance & Entertainment"
+      ]
+    },
+    "techcon-2023": {
+      title: "TechCon 2023",
+      tagline: "Innovation & Networking",
+      image: "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?q=80&w=600",
+      date: "12 Jan 2023",
+      time: "9:00 AM - 6:00 PM",
+      location: "Convention Center, Mumbai",
+      description: "Annual technology conference with keynote speeches, workshops, and networking sessions for professionals.",
+      gallery: [
+        "https://images.unsplash.com/photo-1522202221272-1f6b1de21b12?q=80&w=600",
+        "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=600"
+      ],
+      schedule: [
+        "9:00 AM - Registration & Breakfast",
+        "10:00 AM - Keynote Address",
+        "12:00 PM - Workshop Sessions",
+        "2:00 PM - Networking Lunch",
+        "3:00 PM - Panel Discussion",
+        "5:00 PM - Closing Ceremony"
+      ]
+    }
+    // Add more events here...
+  };
+
+  // Get query parameter
+  const params = new URLSearchParams(window.location.search);
+  const eventId = params.get("event");
+
+  if (eventId && events[eventId]) {
+    const event = events[eventId];
+    document.getElementById("eventTitle").textContent = event.title;
+    document.getElementById("eventTagline").textContent = event.tagline;
+    document.getElementById("eventImage").src = event.image;
+    document.getElementById("eventImage").alt = event.title;
+    document.getElementById("eventDate").textContent = event.date;
+    document.getElementById("eventTime").textContent = event.time;
+    document.getElementById("eventLocation").textContent = event.location;
+    document.getElementById("eventDescription").textContent = event.description;
+
+    // Populate gallery
+    const galleryEl = document.getElementById("gallery");
+    event.gallery.forEach(img => {
+      const imgEl = document.createElement("img");
+      imgEl.src = img;
+      imgEl.alt = event.title;
+      imgEl.className = "w-full h-48 object-cover rounded-lg shadow hover:scale-105 transition";
+      galleryEl.appendChild(imgEl);
+    });
+
+    // Populate schedule
+    const scheduleEl = document.getElementById("eventSchedule");
+    event.schedule.forEach(item => {
+      const li = document.createElement("li");
+      li.textContent = item;
+      scheduleEl.appendChild(li);
+    });
+  } else {
+    document.getElementById("eventTitle").textContent = "Event Not Found";
+    document.getElementById("eventDescription").textContent = "The event you are looking for does not exist.";
+  }
+
+  // Fade-in on scroll
+  function revealOnScroll() {
+    document.querySelectorAll('.fade-in').forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 60) el.classList.add('visible');
+    });
+  }
+  window.addEventListener('scroll', revealOnScroll);
+  window.addEventListener('DOMContentLoaded', revealOnScroll);
+</script>
+</body>
+</html>
